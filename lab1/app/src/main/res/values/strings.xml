@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name" translatable="false">lab1</string>
+    <string name="title" translatable="false">SENG303 Lab 1</string>
+    <string name="cancel" translatable="false">Cancel</string>
+    <string name="delete" translatable="false">Delete</string>
+    <string name="edit" translatable="false">Edit</string>
+    <string name="note_list" translatable="false">Note List</string>
+    <string name="delete_note" translatable="false">Delete note: "%1$s"?</string>
+</resources>

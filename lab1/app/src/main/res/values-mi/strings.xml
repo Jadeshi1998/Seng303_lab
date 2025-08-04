@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cancel">Whakakore</string>
+    <string name="title">SENG303 Awheawhe 1</string>
+    <string name="delete">Mukua</string>
+    <string name="edit">Whakatikatika</string>
+    <string name="note_list">Rarangi Tuhipoka</string>
+    <string name="delete_note">Mukua te tuhipoka: "%1$s"?</string>
+
+</resources>
